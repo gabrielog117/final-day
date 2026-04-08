@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div>
+            <h2>My Portfolio</h2>
+            <div>
+                <ul>
+                    <li><a href="home"><i class="fa-solid fa-home">Home</i></a></li>
+                    <li><a href=""><i class="fa-solid fa-info">About</i></a></li>
+                    <li><a href=""><i class="fa-solid fa-wrench">Skills</i></a></li>
+                    <li><a href=""><i class="fa-solid fa-camera">Gallery</i></a></li>
+                    <li><a href=""><i class="fa-solid fa-envelope">Contact</i></a></li>
+                </ul>
+            </div>
+        </div>
+        <div>
+            <img src="assets/image/17.jpeg" alt="">
+            <h1>Hello, I am a Web Developer</h1>
+            <p>I build modern websites</p>
+            <h2>Toggle Theme</h2>
+        </div>
+        <div>
+            <img src="assets/image/10.pnge.jpg" alt="">
+            <h2>Obigba Gabriel Ufuoma</h2>
+            <p>Frontend Developer</p>
+            <h3>I am learning HTML, CSS and JavaScript and building responsive websites</h3>
+        </div>
+        <div>
+            <h2>Skills</h2>
+            <h3>HTML</h3>
+            <h3>CSS Grid</h3>
+            <h3>JavaScript</h3>
+        </div>
+        <div>
+            <h2>Pojects</h2>
+            <div class="flex">
+                <div class="project1">
+                    <img src="assets/image/8.pnge.jpeg" alt="">
+                    <h2>Project One</h2>
+                    <p>Simple website project</p>
+                    <button class="top">Live</button>
+                    <button class="top2">Code</button>
+                </div>
+                <div class="project2">
+                    <img src="assets/image/6.pnge.jpeg" alt="">
+                    <h2>Project Two</h2>
+                    <p>Responsive design project</p>
+                    <button class="top">Live</button>
+                    <button class="top2">Code</button>
+                </div>
+                <div class="project3">
+                    <img src="assets/image/9.pnge.jpeg" alt="">
+                    <h2>Project Three</h2>
+                    <p>JavaScript mini app</p>
+                    <button class="top">Live</button>
+                    <button class="top2">Code</button>
+                </div>
+                <div class="project4">
+                    <img src="assets/image/4.pnge.jpeg" alt="">
+                    <h2>Project Four</h2>
+                    <p>Portfolio layout</p>
+                    <button class="top">Live</button>
+                    <button class="top2">Code</button>
+                </div>
+            </div>
+        </div>
+        <div>
+            <form action="">
+                <label for=""></label>
+                <input type="text" id="name"><br><br>
+                <label for=""></label>
+                <input type="email"><br><br>
+                <label for=""></label>
+                <input type="text" id="message"><br><br>
+                <button id="get" onclick="car()">send</button>
+            </form>
+        </div>
+        <div>
+            <footer>
+                <p>&copf; 2026 Student Portfolio</p>
+                <p>Follow: Twitter | GitHub | Linkedin</p>
+            </footer>
+        </div>
+    </div>
+    <script>
+        function car(){
+            let myName=document.getElementById("name").value;
+            alert(myName + ", message sent succefully" )
+        }
+    </script>
+</body>
+</html>
